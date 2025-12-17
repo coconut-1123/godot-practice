@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbals8vskbu6w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lv0v5"]
+size = Vector2(1292, 20)
+
+[node name="ground" type="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(640, 720)
+shape = SubResource("RectangleShape2D_lv0v5")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+offset = Vector2(640, 720)
+transform = Transform2D(1, 0, 0, 1, 640, 720)
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = -643.0
+offset_top = -10.0
+offset_right = 644.0
+offset_bottom = 9.0

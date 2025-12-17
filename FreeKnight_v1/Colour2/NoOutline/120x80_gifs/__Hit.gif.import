@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://boht3q08h8shm"
+path="res://.godot/imported/__Hit.gif-c51e064527e92c5d1bc4a74614ac0c4f.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/NoOutline/120x80_gifs/__Hit.gif"
+dest_files=["res://.godot/imported/__Hit.gif-c51e064527e92c5d1bc4a74614ac0c4f.tres"]
+
+[params]
+
+frames_per_second=30

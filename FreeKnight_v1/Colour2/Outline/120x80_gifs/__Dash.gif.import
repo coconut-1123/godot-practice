@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://brqaaqxch4bd2"
+path="res://.godot/imported/__Dash.gif-40a68da9d3691ad6fa79f63b5613a958.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/Outline/120x80_gifs/__Dash.gif"
+dest_files=["res://.godot/imported/__Dash.gif-40a68da9d3691ad6fa79f63b5613a958.tres"]
+
+[params]
+
+frames_per_second=30

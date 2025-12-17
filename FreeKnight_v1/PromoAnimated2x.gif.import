@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://jc4iqpmfi7fb"
+path="res://.godot/imported/PromoAnimated2x.gif-2bc9fecd7f5931787d2c3f4a410ee686.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/PromoAnimated2x.gif"
+dest_files=["res://.godot/imported/PromoAnimated2x.gif-2bc9fecd7f5931787d2c3f4a410ee686.tres"]
+
+[params]
+
+frames_per_second=30

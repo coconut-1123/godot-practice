@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://dxc0bp2kixb8d"
+path="res://.godot/imported/__SlideTransitionEnd.gif-9f6836b0124b3c063487bf4fc90bfb13.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__SlideTransitionEnd.gif"
+dest_files=["res://.godot/imported/__SlideTransitionEnd.gif-9f6836b0124b3c063487bf4fc90bfb13.tres"]
+
+[params]
+
+frames_per_second=30

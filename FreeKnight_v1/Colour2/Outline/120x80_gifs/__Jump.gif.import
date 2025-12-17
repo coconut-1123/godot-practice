@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://c6uxkfwq2tq8a"
+path="res://.godot/imported/__Jump.gif-4e0d249e339c586201e0ebdcb6e9e47e.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/Outline/120x80_gifs/__Jump.gif"
+dest_files=["res://.godot/imported/__Jump.gif-4e0d249e339c586201e0ebdcb6e9e47e.tres"]
+
+[params]
+
+frames_per_second=30

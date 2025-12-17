@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://2d3kgnyglsvw"
+path="res://.godot/imported/__Run.gif-1abe694c2371d6ea7ab1eb4744d0868d.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__Run.gif"
+dest_files=["res://.godot/imported/__Run.gif-1abe694c2371d6ea7ab1eb4744d0868d.tres"]
+
+[params]
+
+frames_per_second=30

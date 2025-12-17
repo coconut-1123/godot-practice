@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://ci1gripj37csk"
+path="res://.godot/imported/__WallClimbNoMovement.gif-512c7063646909f75d0b1e9f255efac9.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/Outline/120x80_gifs/__WallClimbNoMovement.gif"
+dest_files=["res://.godot/imported/__WallClimbNoMovement.gif-512c7063646909f75d0b1e9f255efac9.tres"]
+
+[params]
+
+frames_per_second=30

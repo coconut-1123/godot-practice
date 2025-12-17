@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://hphb3t7jr53m"
+path="res://.godot/imported/__CrouchAll.gif-dd711c0d407685c9bcbe91ede2b1c427.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__CrouchAll.gif"
+dest_files=["res://.godot/imported/__CrouchAll.gif-dd711c0d407685c9bcbe91ede2b1c427.tres"]
+
+[params]
+
+frames_per_second=30

@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://cbgu0m0svlvd6"
+path="res://.godot/imported/__TurnAround.gif-ae3b860f8e1642548467b7bf5d15df4e.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/Outline/120x80_gifs/__TurnAround.gif"
+dest_files=["res://.godot/imported/__TurnAround.gif-ae3b860f8e1642548467b7bf5d15df4e.tres"]
+
+[params]
+
+frames_per_second=30

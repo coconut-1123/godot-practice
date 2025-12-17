@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://dimupsln0oukv"
+path="res://.godot/imported/__Roll.gif-fdad3a7bc4e8778710974570cbbdcce7.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__Roll.gif"
+dest_files=["res://.godot/imported/__Roll.gif-fdad3a7bc4e8778710974570cbbdcce7.tres"]
+
+[params]
+
+frames_per_second=30

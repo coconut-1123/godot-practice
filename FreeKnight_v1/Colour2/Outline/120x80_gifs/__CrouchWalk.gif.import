@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://c54cl57wp823d"
+path="res://.godot/imported/__CrouchWalk.gif-eb5ea48154e274038ba9b74730c46ea3.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/Outline/120x80_gifs/__CrouchWalk.gif"
+dest_files=["res://.godot/imported/__CrouchWalk.gif-eb5ea48154e274038ba9b74730c46ea3.tres"]
+
+[params]
+
+frames_per_second=30

@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://vjgr0ivxamt6"
+path="res://.godot/imported/__Death.gif-dea2282f09ed4fd7711d82df63f419db.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__Death.gif"
+dest_files=["res://.godot/imported/__Death.gif-dea2282f09ed4fd7711d82df63f419db.tres"]
+
+[params]
+
+frames_per_second=30

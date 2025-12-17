@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://c653kmlexst3p"
+path="res://.godot/imported/__CrouchTransition.gif-e4f05484a7e43db8dcc7df74c08d41b3.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/NoOutline/120x80_gifs/__CrouchTransition.gif"
+dest_files=["res://.godot/imported/__CrouchTransition.gif-e4f05484a7e43db8dcc7df74c08d41b3.tres"]
+
+[params]
+
+frames_per_second=30

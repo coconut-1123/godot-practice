@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://2ceueqifmgfe"
+path="res://.godot/imported/__WallHang.gif-d1943b6569f5a4903c61f8942cf378e5.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/NoOutline/120x80_gifs/__WallHang.gif"
+dest_files=["res://.godot/imported/__WallHang.gif-d1943b6569f5a4903c61f8942cf378e5.tres"]
+
+[params]
+
+frames_per_second=30

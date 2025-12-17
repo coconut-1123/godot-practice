@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://c55w3nka0wg4u"
+path="res://.godot/imported/__Idle.gif-a60c3e6930adefeb4d1a78956581499e.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/NoOutline/120x80_gifs/__Idle.gif"
+dest_files=["res://.godot/imported/__Idle.gif-a60c3e6930adefeb4d1a78956581499e.tres"]
+
+[params]
+
+frames_per_second=30

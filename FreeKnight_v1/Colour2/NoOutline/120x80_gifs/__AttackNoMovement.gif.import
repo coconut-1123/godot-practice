@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://cjee2yetnqkmh"
+path="res://.godot/imported/__AttackNoMovement.gif-882dc87f770f6976de6ee86cb5aac7ec.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour2/NoOutline/120x80_gifs/__AttackNoMovement.gif"
+dest_files=["res://.godot/imported/__AttackNoMovement.gif-882dc87f770f6976de6ee86cb5aac7ec.tres"]
+
+[params]
+
+frames_per_second=30

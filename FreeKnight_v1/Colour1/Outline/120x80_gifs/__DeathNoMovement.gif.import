@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://cpdyt7uljkopk"
+path="res://.godot/imported/__DeathNoMovement.gif-46e14764b975d29e76a47ee2680265cc.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__DeathNoMovement.gif"
+dest_files=["res://.godot/imported/__DeathNoMovement.gif-46e14764b975d29e76a47ee2680265cc.tres"]
+
+[params]
+
+frames_per_second=30

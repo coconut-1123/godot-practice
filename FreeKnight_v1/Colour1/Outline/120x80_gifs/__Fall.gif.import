@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://bisxttorbpxtc"
+path="res://.godot/imported/__Fall.gif-68d43a6ac708a5b492662e45e44b8fdd.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/Outline/120x80_gifs/__Fall.gif"
+dest_files=["res://.godot/imported/__Fall.gif-68d43a6ac708a5b492662e45e44b8fdd.tres"]
+
+[params]
+
+frames_per_second=30

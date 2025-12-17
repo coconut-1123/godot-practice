@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://xdgb53k3bpmy"
+path="res://.godot/imported/__JumpFallInbetween.gif-48822542fdbd8a7a291fdb6f184201ed.tres"
+
+[deps]
+
+source_file="res://FreeKnight_v1/Colour1/NoOutline/120x80_gifs/__JumpFallInbetween.gif"
+dest_files=["res://.godot/imported/__JumpFallInbetween.gif-48822542fdbd8a7a291fdb6f184201ed.tres"]
+
+[params]
+
+frames_per_second=30
